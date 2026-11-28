@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Machine Learning model files
+*.pkl
+*.joblib
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Local datasets (if not publishing them)
+# dataset/
